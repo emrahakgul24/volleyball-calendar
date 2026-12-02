@@ -2089,24 +2089,6 @@
   ]
  },
  {
-  "id": "tvf-sul26-le075",
-  "feed": "sultanlar",
-  "competition": "Sultanlar Ligi",
-  "stage": "Week 11",
-  "home": "Manisa Büyükşehir Belediye Spor",
-  "away": "Aras Kargo",
-  "date": "2026-11-29",
-  "time": null,
-  "venue": "Muradiye Spor Salonu",
-  "city": "Manisa",
-  "tv": "TVF Voleybol TV",
-  "result": "",
-  "teams": [
-   "Manisa Büyükşehir Belediye Spor",
-   "Aras Kargo"
-  ]
- },
- {
   "id": "tvf-2026-cev-champions-league-clvw-15",
   "feed": "europe",
   "competition": "CEV Champions League",
@@ -2117,7 +2099,7 @@
   "time": "21:00",
   "venue": "Mulhouse-Palais Des Sports",
   "city": "Fransa",
-  "tv": "",
+  "tv": "TRT Spor Yıldız",
   "result": "",
   "teams": [
    "Vakıfbank"
@@ -2151,7 +2133,7 @@
   "time": "19:30",
   "venue": "Eczacıbaşı Spor Salonu",
   "city": "İstanbul",
-  "tv": "",
+  "tv": "TRT Spor Yıldız",
   "result": "",
   "teams": [
    "Eczacıbaşı Peron İstanbul"
@@ -2202,7 +2184,7 @@
   "time": "19:00",
   "venue": "Burhan Felek Vestel Voleybol Salonu",
   "city": "İstanbul",
-  "tv": "",
+  "tv": "TRT Spor Yıldız",
   "result": "",
   "teams": [
    "Galatasaray Daikin"
@@ -2219,7 +2201,7 @@
   "time": "22:00",
   "venue": "Paris-Salle Geo Andre",
   "city": "Fransa",
-  "tv": "",
+  "tv": "TRT Spor Yıldız",
   "result": "",
   "teams": [
    "Fenerbahçe Medicana"
@@ -2753,6 +2735,24 @@
   "teams": [
    "Eczacıbaşı Peron İstanbul",
    "Türk Hava Yolları"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le075",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 11",
+  "home": "Manisa Büyükşehir Belediye Spor",
+  "away": "Aras Kargo",
+  "date": "2027-01-05",
+  "time": null,
+  "venue": "Muradiye Spor Salonu",
+  "city": "Manisa",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Manisa Büyükşehir Belediye Spor",
+   "Aras Kargo"
   ]
  },
  {
