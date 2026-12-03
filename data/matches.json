@@ -2100,7 +2100,7 @@
   "venue": "Mulhouse-Palais Des Sports",
   "city": "Fransa",
   "tv": "TRT Spor Yıldız",
-  "result": "",
+  "result": "0-3",
   "teams": [
    "Vakıfbank"
   ]
@@ -2735,24 +2735,6 @@
   "teams": [
    "Eczacıbaşı Peron İstanbul",
    "Türk Hava Yolları"
-  ]
- },
- {
-  "id": "tvf-sul26-le075",
-  "feed": "sultanlar",
-  "competition": "Sultanlar Ligi",
-  "stage": "Week 11",
-  "home": "Manisa Büyükşehir Belediye Spor",
-  "away": "Aras Kargo",
-  "date": "2027-01-05",
-  "time": null,
-  "venue": "Muradiye Spor Salonu",
-  "city": "Manisa",
-  "tv": "TVF Voleybol TV",
-  "result": "",
-  "teams": [
-   "Manisa Büyükşehir Belediye Spor",
-   "Aras Kargo"
   ]
  },
  {
