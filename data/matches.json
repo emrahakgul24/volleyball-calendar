@@ -2110,14 +2110,14 @@
   "feed": "europe",
   "competition": "CEV Challenge Cup",
   "stage": "Round of 32",
-  "home": "Aras Kargo",
-  "away": "Zaon Kifissia 1962 (GRE)",
+  "home": "Zaon Kifissia 1962 (GRE)",
+  "away": "Aras Kargo",
   "date": "2026-12-02",
   "time": "19:00",
   "venue": "Atina-Zirineio Sport Hall",
   "city": "Yunanistan",
   "tv": "",
-  "result": "",
+  "result": "3-1",
   "teams": [
    "Aras Kargo"
   ]
@@ -2133,8 +2133,8 @@
   "time": "19:30",
   "venue": "Eczacıbaşı Spor Salonu",
   "city": "İstanbul",
-  "tv": "TRT Spor Yıldız",
-  "result": "",
+  "tv": "TRT Spor",
+  "result": "3-0",
   "teams": [
    "Eczacıbaşı Peron İstanbul"
   ]
@@ -2145,11 +2145,11 @@
   "competition": "CEV Cup",
   "stage": "Round of 32",
   "home": "Zeren Spor",
-  "away": "OK Herceg Novi (MNE)",
+  "away": "OK Herceg Novi",
   "date": "2026-12-03",
   "time": "18:00",
   "venue": "TVF Ziraat Bankkart Voleybol Salonu",
-  "city": "Ankara",
+  "city": "",
   "tv": "",
   "result": "",
   "teams": [
@@ -2161,8 +2161,8 @@
   "feed": "europe",
   "competition": "CEV Challenge Cup",
   "stage": "Round of 32",
-  "home": "Zaon Kifissia 1962 (GRE)",
-  "away": "Aras Kargo",
+  "home": "Aras Kargo",
+  "away": "Zaon Kifissia 1962 (GRE)",
   "date": "2026-12-03",
   "time": "19:00",
   "venue": "Atina-Zirineio Sport Hall",
