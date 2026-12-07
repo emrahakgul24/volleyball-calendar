@@ -2219,7 +2219,7 @@
   "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
   "city": "İstanbul",
   "tv": "TVF Voleybol TV",
-  "result": "",
+  "result": "3-0",
   "teams": [
    "Galatasaray Daikin",
    "Kuzeyboru"
@@ -2237,7 +2237,7 @@
   "venue": "TVF Ziraat Bankkart Voleybol Salonu",
   "city": "Ankara",
   "tv": "TRT Spor Yıldız",
-  "result": "",
+  "result": "3-0",
   "teams": [
    "İlbank",
    "Manisa Büyükşehir Belediye Spor"
@@ -2255,7 +2255,7 @@
   "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
   "city": "İstanbul",
   "tv": "TVF Voleybol TV",
-  "result": "",
+  "result": "3-0",
   "teams": [
    "Türk Hava Yolları",
    "Zeren Spor"
@@ -2273,7 +2273,7 @@
   "venue": "TVF Cengiz Göllü Voleybol Salonu",
   "city": "Bursa",
   "tv": "TRT Spor Yıldız",
-  "result": "",
+  "result": "2-3",
   "teams": [
    "Nilüfer Belediyespor Eker",
    "Göztepe Yuppo"
@@ -2338,7 +2338,7 @@
   "competition": "Club World Championship",
   "stage": "Pool B",
   "home": "Vakıfbank",
-  "away": "Zhetsu VC (KAZ)",
+  "away": "Zhetysu VC (KAZ)",
   "date": "2026-12-08",
   "time": "19:30",
   "venue": "Sao Paulo",
@@ -2355,7 +2355,7 @@
   "competition": "Club World Championship",
   "stage": "Pool B",
   "home": "Vakıfbank",
-  "away": "Al Ahly SC (EGY)",
+  "away": "Ahly SC (EGY)",
   "date": "2026-12-09",
   "time": "16:00",
   "venue": "Sao Paulo",
@@ -2371,7 +2371,7 @@
   "feed": "world",
   "competition": "Club World Championship",
   "stage": "Pool A",
-  "home": "Osasco Sao Cristovao Saude (BRA)",
+  "home": "Osasco VC (BRA)",
   "away": "Eczacıbaşı Peron İstanbul",
   "date": "2026-12-10",
   "time": "02:30",
@@ -2389,7 +2389,7 @@
   "competition": "Club World Championship",
   "stage": "Pool A",
   "home": "Eczacıbaşı Peron İstanbul",
-  "away": "Club Alianza Lima (PER)",
+  "away": "Alianza Lima (PER)",
   "date": "2026-12-10",
   "time": "19:30",
   "venue": "Sao Paulo",
@@ -2401,12 +2401,12 @@
   ]
  },
  {
-  "id": "tvf-world-2026-12-10-vakifbank-sesi-bauru-bra",
+  "id": "tvf-world-2026-12-10-vakifbank-associacao-volei-bauru-bra",
   "feed": "world",
   "competition": "Club World Championship",
   "stage": "Pool B",
   "home": "Vakıfbank",
-  "away": "Sesi Bauru (BRA)",
+  "away": "Associacao Volei Bauru (BRA)",
   "date": "2026-12-10",
   "time": "23:00",
   "venue": "Sao Paulo",
@@ -2556,6 +2556,23 @@
   "result": "",
   "teams": [
    "Eczacıbaşı Peron İstanbul"
+  ]
+ },
+ {
+  "id": "tvf-2026-cev-cup-ccw-43",
+  "feed": "europe",
+  "competition": "CEV Cup",
+  "stage": "Final",
+  "home": "Emalsa Gran Canaria",
+  "away": "Zeren Spor",
+  "date": "2026-12-17",
+  "time": "20:00",
+  "venue": "",
+  "city": "İspanya",
+  "tv": "",
+  "result": "",
+  "teams": [
+   "Zeren Spor"
   ]
  },
  {
@@ -2789,10 +2806,10 @@
   ]
  },
  {
-  "id": "tvf-europe-2027-01-13-zeren-spor-emalsa-gran-canaria-esp",
+  "id": "tvf-2026-cev-cup-ccw-44",
   "feed": "europe",
   "competition": "CEV Cup",
-  "stage": "Round of 16",
+  "stage": "Final",
   "home": "Zeren Spor",
   "away": "Emalsa Gran Canaria (ESP)",
   "date": "2027-01-13",
