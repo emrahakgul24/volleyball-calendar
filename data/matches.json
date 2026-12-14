@@ -2418,23 +2418,6 @@
   ]
  },
  {
-  "id": "tvf-world-2026-12-12-vakifbank-osasco-vc-bra",
-  "feed": "world",
-  "competition": "Club World Championship",
-  "stage": "Semifinal",
-  "home": "Vakıfbank",
-  "away": "Osasco VC (BRA)",
-  "date": "2026-12-12",
-  "time": "02:00",
-  "venue": "Sao Paulo-Wlamir Marques Multi Sports Gymnasium",
-  "city": "Brezilya",
-  "tv": "HT Spor",
-  "result": "",
-  "teams": [
-   "Vakıfbank"
-  ]
- },
- {
   "id": "tvf-sul26-le086",
   "feed": "sultanlar",
   "competition": "Sultanlar Ligi",
@@ -2446,7 +2429,7 @@
   "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
   "city": "İstanbul",
   "tv": "TVF Voleybol TV",
-  "result": "",
+  "result": "3-0",
   "teams": [
    "Galatasaray Daikin",
    "Sinnada Hotels Afyon Belediye Yüntaş"
@@ -2464,7 +2447,7 @@
   "venue": "TVF Ziraat Bankkart Voleybol Salonu",
   "city": "Ankara",
   "tv": "TVF Voleybol TV",
-  "result": "",
+  "result": "2-3",
   "teams": [
    "Zeren Spor",
    "Nilüfer Belediyespor Eker"
@@ -2482,9 +2465,26 @@
   "venue": "Sao Paulo-Wlamir Marques Multi Sports Gymnasium",
   "city": "Brezilya",
   "tv": "HT Spor",
-  "result": "",
+  "result": "3-1",
   "teams": [
    "Eczacıbaşı Peron İstanbul"
+  ]
+ },
+ {
+  "id": "tvf-world-2026-12-13-vakifbank-osasco-vc-bra",
+  "feed": "world",
+  "competition": "Club World Championship",
+  "stage": "Semifinal",
+  "home": "Vakıfbank",
+  "away": "Osasco VC (BRA)",
+  "date": "2026-12-13",
+  "time": "02:00",
+  "venue": "Sao Paulo-Wlamir Marques Multi Sports Gymnasium",
+  "city": "Brezilya",
+  "tv": "HT Spor",
+  "result": "3-0",
+  "teams": [
+   "Vakıfbank"
   ]
  },
  {
@@ -2499,7 +2499,7 @@
   "venue": "Aksaray Spor Salonu",
   "city": "Aksaray",
   "tv": "TRT Spor Yıldız",
-  "result": "",
+  "result": "1-3",
   "teams": [
    "Kuzeyboru",
    "Fenerbahçe Medicana"
@@ -2517,7 +2517,7 @@
   "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
   "city": "İstanbul",
   "tv": "TVF Voleybol TV",
-  "result": "",
+  "result": "3-1",
   "teams": [
    "Beşiktaş",
    "İlbank"
@@ -2535,10 +2535,28 @@
   "venue": "TVF Atatürk Voleybol Spor Kompleksi",
   "city": "İzmir",
   "tv": "TRT Spor Yıldız",
-  "result": "",
+  "result": "2-3",
   "teams": [
    "Göztepe Yuppo",
    "Aras Kargo"
+  ]
+ },
+ {
+  "id": "tvf-world-2026-12-14-eczacibasi-peron-istanbul-vakifbank",
+  "feed": "world",
+  "competition": "Club World Championship",
+  "stage": "Final",
+  "home": "Eczacıbaşı Peron İstanbul",
+  "away": "Vakıfbank",
+  "date": "2026-12-14",
+  "time": "02:00",
+  "venue": "Sao Paulo-Wlamir Marques Multi Sports Gymnasium",
+  "city": "Brezilya",
+  "tv": "HT Spor",
+  "result": "",
+  "teams": [
+   "Eczacıbaşı Peron İstanbul",
+   "Vakıfbank"
   ]
  },
  {
@@ -2840,42 +2858,6 @@
   "teams": [
    "Vakıfbank",
    "Göztepe Yuppo"
-  ]
- },
- {
-  "id": "tvf-sul26-le104",
-  "feed": "sultanlar",
-  "competition": "Sultanlar Ligi",
-  "stage": "Week 15",
-  "home": "Aras Kargo",
-  "away": "Eczacıbaşı Peron İstanbul",
-  "date": "2027-01-02",
-  "time": "16:00",
-  "venue": "TVF Atatürk Voleybol Spor Kompleksi",
-  "city": "İzmir",
-  "tv": "TRT Spor Yıldız",
-  "result": "",
-  "teams": [
-   "Aras Kargo",
-   "Eczacıbaşı Peron İstanbul"
-  ]
- },
- {
-  "id": "tvf-sul26-le102",
-  "feed": "sultanlar",
-  "competition": "Sultanlar Ligi",
-  "stage": "Week 15",
-  "home": "Nilüfer Belediyespor Eker",
-  "away": "Galatasaray Daikin",
-  "date": "2027-01-02",
-  "time": "17:00",
-  "venue": "TVF Cengiz Göllü Voleybol Salonu",
-  "city": "Bursa",
-  "tv": "TRT Spor",
-  "result": "",
-  "teams": [
-   "Nilüfer Belediyespor Eker",
-   "Galatasaray Daikin"
   ]
  },
  {
