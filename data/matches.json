@@ -2571,7 +2571,7 @@
   "venue": "Burhan Felek Vestel Voleybol Salonu",
   "city": "İstanbul",
   "tv": "TRT Spor Yıldız",
-  "result": "",
+  "result": "3-0",
   "teams": [
    "Galatasaray Daikin"
   ]
@@ -2958,7 +2958,7 @@
   "home": "Vakıfbank",
   "away": "Fenerbahçe Medicana",
   "date": "2027-01-06",
-  "time": "18:00",
+  "time": "17:00",
   "venue": "Vakıfbank Spor Sarayı",
   "city": "İstanbul",
   "tv": "TRT Spor",
@@ -3180,6 +3180,24 @@
   ]
  },
  {
+  "id": "tvf-sul26-le117",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 17",
+  "home": "Fenerbahçe Medicana",
+  "away": "Zeren Spor",
+  "date": "2027-01-16",
+  "time": "13:00",
+  "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
+  "city": "İstanbul",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Fenerbahçe Medicana",
+   "Zeren Spor"
+  ]
+ },
+ {
   "id": "tvf-sul26-le113",
   "feed": "sultanlar",
   "competition": "Sultanlar Ligi",
@@ -3267,24 +3285,6 @@
   "teams": [
    "Aras Kargo",
    "Sinnada Hotels Afyon Belediye Yüntaş"
-  ]
- },
- {
-  "id": "tvf-sul26-le117",
-  "feed": "sultanlar",
-  "competition": "Sultanlar Ligi",
-  "stage": "Week 17",
-  "home": "Fenerbahçe Medicana",
-  "away": "Zeren Spor",
-  "date": "2027-01-16",
-  "time": "19:00",
-  "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
-  "city": "İstanbul",
-  "tv": "TVF Voleybol TV",
-  "result": "",
-  "teams": [
-   "Fenerbahçe Medicana",
-   "Zeren Spor"
   ]
  },
  {
