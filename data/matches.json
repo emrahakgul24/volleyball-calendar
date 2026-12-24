@@ -2782,7 +2782,7 @@
   "venue": "TVF Atatürk Voleybol Spor Kompleksi",
   "city": "İzmir",
   "tv": "TRT Spor",
-  "result": "",
+  "result": "0-3",
   "teams": [
    "Aras Kargo",
    "Fenerbahçe Medicana"
@@ -2799,8 +2799,8 @@
   "time": "15:00",
   "venue": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
   "city": "İstanbul",
-  "tv": "TRT Spor",
-  "result": "",
+  "tv": "Tabii Spor",
+  "result": "3-2",
   "teams": [
    "Eczacıbaşı Peron İstanbul",
    "Türk Hava Yolları"
@@ -3129,6 +3129,21 @@
   ]
  },
  {
+  "id": "tvf-national-2027-01-13-turkiye-sirbistan",
+  "feed": "national",
+  "competition": "European Championship",
+  "stage": "Round 1",
+  "home": "Türkiye",
+  "away": "Sırbistan",
+  "date": "2027-01-13",
+  "time": "16:30",
+  "venue": "Podgorica-Sc Verde",
+  "city": "Karadağ",
+  "tv": "",
+  "result": "",
+  "teams": []
+ },
+ {
   "id": "tvf-2026-cev-champions-league-clvw-52",
   "feed": "europe",
   "competition": "CEV Champions League",
@@ -3178,6 +3193,36 @@
   "teams": [
    "Galatasaray Daikin"
   ]
+ },
+ {
+  "id": "tvf-national-2027-01-14-rusya-turkiye",
+  "feed": "national",
+  "competition": "European Championship",
+  "stage": "Round 1",
+  "home": "Rusya",
+  "away": "Türkiye",
+  "date": "2027-01-14",
+  "time": "16:30",
+  "venue": "Podgorica-Sc Verde",
+  "city": "Karadağ",
+  "tv": "",
+  "result": "",
+  "teams": []
+ },
+ {
+  "id": "tvf-national-2027-01-15-turkiye-romanya",
+  "feed": "national",
+  "competition": "European Championship",
+  "stage": "Round 1",
+  "home": "Türkiye",
+  "away": "Romanya",
+  "date": "2027-01-15",
+  "time": "14:00",
+  "venue": "Podgorica-Sc Verde",
+  "city": "Karadağ",
+  "tv": "",
+  "result": "",
+  "teams": []
  },
  {
   "id": "tvf-sul26-le117",
