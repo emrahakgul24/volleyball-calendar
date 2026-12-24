@@ -3369,6 +3369,150 @@
   ]
  },
  {
+  "id": "tvf-sul26-le122",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 18",
+  "home": "Türk Hava Yolları",
+  "away": "Aras Kargo",
+  "date": "2027-01-23",
+  "time": "13:00",
+  "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
+  "city": "İstanbul",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Türk Hava Yolları",
+   "Aras Kargo"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le123",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 18",
+  "home": "Zeren Spor",
+  "away": "Manisa Büyükşehir Belediye Spor",
+  "date": "2027-01-23",
+  "time": "13:00",
+  "venue": "TVF Ziraat Bankkart Voleybol Salonu",
+  "city": "Ankara",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Zeren Spor",
+   "Manisa Büyükşehir Belediye Spor"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le124",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 18",
+  "home": "Sinnada Hotels Afyon Belediye Yüntaş",
+  "away": "İlbank",
+  "date": "2027-01-23",
+  "time": "15:00",
+  "venue": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+  "city": "Afyonkarahisar",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Sinnada Hotels Afyon Belediye Yüntaş",
+   "İlbank"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le120",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 18",
+  "home": "Nilüfer Belediyespor Eker",
+  "away": "Kuzeyboru",
+  "date": "2027-01-23",
+  "time": "15:30",
+  "venue": "TVF Cengiz Göllü Voleybol Salonu",
+  "city": "Bursa",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Nilüfer Belediyespor Eker",
+   "Kuzeyboru"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le121",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 18",
+  "home": "Göztepe Yuppo",
+  "away": "Beşiktaş",
+  "date": "2027-01-23",
+  "time": "16:00",
+  "venue": "TVF Atatürk Voleybol Spor Kompleksi",
+  "city": "İzmir",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Göztepe Yuppo",
+   "Beşiktaş"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le125",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 18",
+  "home": "Eczacıbaşı Peron İstanbul",
+  "away": "Fenerbahçe Medicana",
+  "date": "2027-01-23",
+  "time": "16:00",
+  "venue": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+  "city": "İstanbul",
+  "tv": "TRT Spor Yıldız",
+  "result": "",
+  "teams": [
+   "Eczacıbaşı Peron İstanbul",
+   "Fenerbahçe Medicana"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le126",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 18",
+  "home": "Galatasaray Daikin",
+  "away": "Vakıfbank",
+  "date": "2027-01-23",
+  "time": "19:00",
+  "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
+  "city": "İstanbul",
+  "tv": "TRT Spor Yıldız",
+  "result": "",
+  "teams": [
+   "Galatasaray Daikin",
+   "Vakıfbank"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le075",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 11",
+  "home": "Manisa Büyükşehir Belediye Spor",
+  "away": "Aras Kargo",
+  "date": "2027-01-26",
+  "time": "19:00",
+  "venue": "Muradiye Spor Salonu",
+  "city": "Manisa",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Manisa Büyükşehir Belediye Spor",
+   "Aras Kargo"
+  ]
+ },
+ {
   "id": "tvf-2026-cev-champions-league-clvw-45",
   "feed": "europe",
   "competition": "CEV Champions League",
@@ -3433,6 +3577,132 @@
   "tv": "",
   "result": "",
   "teams": [
+   "Galatasaray Daikin"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le127",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 19",
+  "home": "Kuzeyboru",
+  "away": "Göztepe Yuppo",
+  "date": "2027-01-30",
+  "time": "14:00",
+  "venue": "Aksaray Spor Salonu",
+  "city": "Aksaray",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Kuzeyboru",
+   "Göztepe Yuppo"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le132",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 19",
+  "home": "Vakıfbank",
+  "away": "Sinnada Hotels Afyon Belediye Yüntaş",
+  "date": "2027-01-30",
+  "time": "14:00",
+  "venue": "Vakıfbank Spor Sarayı",
+  "city": "İstanbul",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Vakıfbank",
+   "Sinnada Hotels Afyon Belediye Yüntaş"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le128",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 19",
+  "home": "Aras Kargo",
+  "away": "Nilüfer Belediyespor Eker",
+  "date": "2027-01-30",
+  "time": "16:00",
+  "venue": "TVF Atatürk Voleybol Spor Kompleksi",
+  "city": "İzmir",
+  "tv": "TRT Spor Yıldız",
+  "result": "",
+  "teams": [
+   "Aras Kargo",
+   "Nilüfer Belediyespor Eker"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le131",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 19",
+  "home": "Manisa Büyükşehir Belediye Spor",
+  "away": "Eczacıbaşı Peron İstanbul",
+  "date": "2027-01-30",
+  "time": "16:00",
+  "venue": "Muradiye Spor Salonu",
+  "city": "Manisa",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "Manisa Büyükşehir Belediye Spor",
+   "Eczacıbaşı Peron İstanbul"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le129",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 19",
+  "home": "Beşiktaş",
+  "away": "Zeren Spor",
+  "date": "2027-01-30",
+  "time": "19:00",
+  "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
+  "city": "İstanbul",
+  "tv": "TRT Spor Yıldız",
+  "result": "",
+  "teams": [
+   "Beşiktaş",
+   "Zeren Spor"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le130",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 19",
+  "home": "İlbank",
+  "away": "Türk Hava Yolları",
+  "date": "2027-01-30",
+  "time": "19:00",
+  "venue": "TVF Ziraat Bankkart Voleybol Salonu",
+  "city": "Ankara",
+  "tv": "TVF Voleybol TV",
+  "result": "",
+  "teams": [
+   "İlbank",
+   "Türk Hava Yolları"
+  ]
+ },
+ {
+  "id": "tvf-sul26-le133",
+  "feed": "sultanlar",
+  "competition": "Sultanlar Ligi",
+  "stage": "Week 19",
+  "home": "Fenerbahçe Medicana",
+  "away": "Galatasaray Daikin",
+  "date": "2027-01-31",
+  "time": "13:00",
+  "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
+  "city": "İstanbul",
+  "tv": "TRT Spor Yıldız",
+  "result": "",
+  "teams": [
+   "Fenerbahçe Medicana",
    "Galatasaray Daikin"
   ]
  },
